@@ -29,7 +29,7 @@ while True:
         
         # Infinite loop loop back if a video track ends
         if not success:
-            cap.set(cv2.CAP_PROP_POS_FRAMES, frame_offsets[i])
+            cap.set(cv2.CAP_PROP_POS_FRAMES, 0)
             success, frame = cap.read()
             
         # Resize frame down to optimize processing speed on standard laptops
